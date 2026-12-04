@@ -1,0 +1,60 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "timezone": "Europe/Berlin",
+  "minimumReleaseAge": "1 week",
+  "automerge": true,
+  "schedule": [
+    "before 6am every weekday"
+  ],
+  "assignees": [
+    "thatleda"
+  ],
+  "labels": [
+    "dependencies"
+  ],
+  "rangeStrategy": "pin",
+  "vulnerabilityAlerts": {
+    "enabled": false
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": [
+      "before 6am on monday"
+    ]
+  },
+  "packageRules": [
+    {
+      "groupName": "react",
+      "matchPackageNames": [
+        "react",
+        "react-dom",
+        "react-is",
+        "@types/react"
+      ]
+    },
+    {
+      "groupName": "lint",
+      "matchPackageNames": [
+        "@antfu/eslint-config",
+        "eslint",
+        "@eslint-react/eslint-plugin",
+        "eslint-plugin-react-refresh"
+      ]
+    },
+    {
+      "groupName": "styled-components",
+      "matchPackageNames": [
+        "styled-components",
+        "@types/styled-components"
+      ]
+    },
+    {
+      "groupName": "typescript",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7.0.0"
+    }
+  ]
+}
