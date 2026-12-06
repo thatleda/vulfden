@@ -15,12 +15,12 @@ jobs:
       SANITY_STUDIO_PROJECT_ID: brvct6ie
       SANITY_STUDIO_DATASET: production
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: pnpm/action-setup@v6.1.1
         with:
           cache: true
           cache_dependency_path: pnpm-lock.yaml
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v7.2.0
         with:
           cache: pnpm
           cache-dependency-path: pnpm-lock.yaml
