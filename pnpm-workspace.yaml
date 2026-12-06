@@ -35,8 +35,6 @@ catalog:
 
 minimumReleaseAgeExclude:
   - esbuild@0.28.1
-  - http-proxy-middleware@3.0.7
-  - json-2-csv@5.5.11
 
 overrides:
   '@fastify/static': '>=10.1.2'
