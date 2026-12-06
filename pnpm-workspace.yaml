@@ -13,7 +13,7 @@ allowBuilds:
 
 catalog:
   '@antfu/eslint-config': 10.0.0
-  '@eslint-react/eslint-plugin': 5.30.5
+  '@eslint-react/eslint-plugin': 5.30.7
   '@sanity/document-internationalization': 6.3.2
   '@sanity/icons': 5.4.0
   '@sanity/structure': 2.36.2
@@ -22,8 +22,8 @@ catalog:
   '@sanity/vision': 6.25.0
   '@types/react': 19.3.3
   '@types/styled-components': 5.1.36
-  eslint: 10.15.0
-  eslint-plugin-react-refresh: ^0.5.8
+  eslint: 10.16.0
+  eslint-plugin-react-refresh: 0.5.8
   netlify-cli: 27.20.1
   react: 19.3.1
   react-dom: 19.3.1
