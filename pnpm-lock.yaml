@@ -193,8 +193,8 @@ catalogs:
       specifier: 6.3.3
       version: 6.3.3
     '@sanity/icons':
-      specifier: 5.4.0
-      version: 5.4.0
+      specifier: 5.4.1
+      version: 5.4.1
     '@sanity/structure':
       specifier: 2.36.2
       version: 2.36.2
@@ -276,7 +276,7 @@ importers:
         version: 6.3.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity-plugin-internationalized-array@5.3.12(24806d7fc0afcc396e6c5cc1944779c2))(sanity@6.26.0(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(@noble/hashes@2.4.0)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react@19.3.3)(bare-buffer@3.7.4)(esbuild@0.28.2)(immer@11.2.14)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.3.4)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@sanity/icons':
         specifier: 'catalog:'
-        version: 5.4.0(react@19.3.1)
+        version: 5.4.1(react@19.3.1)
       '@sanity/structure':
         specifier: 'catalog:'
         version: 2.36.2(react@19.3.1)(supports-color@8.1.1)
@@ -3397,12 +3397,6 @@ packages:
     resolution: {integrity: sha512-5wVG/vIiGuGrSmq+Bl3PY7XDgQrGv0fyHdJI64FSulnr2wH3NMqZ6C59UFxnrZ93sr7kOt0zQFoNv2lkPBi0Cg==}
     peerDependencies:
       react: ^16.9 || ^17 || ^18
-
-  '@sanity/icons@5.4.0':
-    resolution: {integrity: sha512-yoLkmg+VT3ZLByf2mMYo8itpSKvmlGyBbViaXKa1HtrA2ebFHJkAKur1I16TYm5mY0glya0BxI+Ndc+gEjYtvg==}
-    engines: {node: '>=20.19 <22 || >=22.12'}
-    peerDependencies:
-      react: ^18 || ^19
 
   '@sanity/icons@5.4.1':
     resolution: {integrity: sha512-vgqnyq3S/wdpleoNdpnkV5gEaEUSEaHRLpNn5NUrgsVdasSW1MJ+P7TsezQtjpJcJGAG2+4PEvb1kMPbTt/PbA==}
@@ -12563,7 +12557,7 @@ snapshots:
   '@sanity/access-ui@6.26.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
       '@sanity/client': 8.18.0
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       '@sanity/ui': 4.4.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       react: 19.3.1
       react-rx: 7.1.0(react@19.3.1)(rxjs@7.8.2)
@@ -12904,7 +12898,7 @@ snapshots:
   '@sanity/document-internationalization@6.3.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity-plugin-internationalized-array@5.3.12(24806d7fc0afcc396e6c5cc1944779c2))(sanity@6.26.0(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(@noble/hashes@2.4.0)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react@19.3.3)(bare-buffer@3.7.4)(esbuild@0.28.2)(immer@11.2.14)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.3.4)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
       '@sanity/client': 8.18.0
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       '@sanity/mutator': 6.27.0(@types/react@19.3.3)
       '@sanity/ui': 4.4.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@sanity/util': 6.27.0(@types/react@19.3.3)
@@ -12945,10 +12939,6 @@ snapshots:
   '@sanity/generate-help-url@4.0.0': {}
 
   '@sanity/icons@1.3.10(react@19.3.1)':
-    dependencies:
-      react: 19.3.1
-
-  '@sanity/icons@5.4.0(react@19.3.1)':
     dependencies:
       react: 19.3.1
 
@@ -13000,7 +12990,7 @@ snapshots:
 
   '@sanity/language-filter@5.0.25(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity@6.26.0(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(@noble/hashes@2.4.0)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react@19.3.3)(bare-buffer@3.7.4)(esbuild@0.28.2)(immer@11.2.14)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.3.4)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       '@sanity/ui': 4.4.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -13270,7 +13260,7 @@ snapshots:
   '@sanity/themer-legacy@0.2.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity@6.26.0(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(@noble/hashes@2.4.0)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react@19.3.3)(bare-buffer@3.7.4)(esbuild@0.28.2)(immer@11.2.14)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.3.4)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
       '@sanity/color': 3.0.9
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       '@sanity/ui': 4.4.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       react: 19.3.1
       react-compiler-runtime: 1.0.0(react@19.3.1)
@@ -13284,7 +13274,7 @@ snapshots:
   '@sanity/themer@0.11.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity@6.26.0(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(@noble/hashes@2.4.0)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react@19.3.3)(bare-buffer@3.7.4)(esbuild@0.28.2)(immer@11.2.14)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.3.4)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@6.0.3)':
     dependencies:
       '@sanity/color': 3.0.9
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       '@sanity/themer-legacy': 0.2.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity@6.26.0(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(@noble/hashes@2.4.0)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react@19.3.3)(bare-buffer@3.7.4)(esbuild@0.28.2)(immer@11.2.14)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.3.4)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@sanity/ui': 4.4.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@xstate/react': 6.1.0(@types/react@19.3.3)(react@19.3.1)(xstate@5.33.4)
@@ -13352,7 +13342,7 @@ snapshots:
   '@sanity/ui@5.0.0-alpha.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@sanity-labs/design-tokens': 0.0.2-alpha.12
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       clsx: 2.1.1
       comment-json: 5.0.0
       dialog-closedby-polyfill: 1.4.1
@@ -13433,7 +13423,7 @@ snapshots:
       '@rexxars/react-split-pane': 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@sanity/client': 8.18.0
       '@sanity/color': 3.0.9
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       '@sanity/lezer-groq': 1.0.4
       '@sanity/telemetry': 1.1.0(react@19.3.1)
       '@sanity/ui': 4.4.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
@@ -18798,7 +18788,7 @@ snapshots:
 
   sanity-plugin-internationalized-array@5.3.12(24806d7fc0afcc396e6c5cc1944779c2):
     dependencies:
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       '@sanity/language-filter': 5.0.25(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity@6.26.0(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(@noble/hashes@2.4.0)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react@19.3.3)(bare-buffer@3.7.4)(esbuild@0.28.2)(immer@11.2.14)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.3.4)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@sanity/ui': 4.4.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@sanity/util': 6.27.0(@types/react@19.3.3)
@@ -18818,7 +18808,7 @@ snapshots:
       '@reduxjs/toolkit': 2.16.0(@types/react@19.3.3)(react-redux@9.3.1(@types/react@19.3.3)(react@19.3.1)(redux@5.0.1))(react@19.3.1)
       '@sanity/client': 8.18.0
       '@sanity/color': 3.0.9
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       '@sanity/ui': 4.4.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@sanity/uuid': 3.0.3
       '@tanem/react-nprogress': 5.0.63(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -18872,7 +18862,7 @@ snapshots:
 
   sanity-plugin-utils@2.0.26(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sanity@6.26.0(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(@noble/hashes@2.4.0)(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.17(supports-color@8.1.1))(@babel/runtime@7.29.17)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react@19.3.3)(bare-buffer@3.7.4)(esbuild@0.28.2)(immer@11.2.14)(jiti@2.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.3.4)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@6.0.3))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
     dependencies:
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       '@sanity/image-url': 2.2.0
       '@sanity/ui': 4.4.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       dequal: 2.0.3
@@ -18921,7 +18911,7 @@ snapshots:
       '@sanity/diff-patch': 7.0.0
       '@sanity/eventsource': 5.0.4
       '@sanity/generate-help-url': 4.0.0
-      '@sanity/icons': 5.4.0(react@19.3.1)
+      '@sanity/icons': 5.4.1(react@19.3.1)
       '@sanity/id-utils': 2.0.0
       '@sanity/image-url': 2.2.0
       '@sanity/logos': 2.2.6(react@19.3.1)
